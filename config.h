@@ -80,6 +80,7 @@ static const char *clipmenucmd[]  = { "clipmenu", NULL };
 static const char *translatecmd[]  = { "dmenu-translate", NULL };
 static const char *screenshotcmd[]  = { "flameshot", "gui", NULL };
 static const char *emojicmd[]  = { "/home/narso/dev/linux/scripts/bemoji/bemoji", "-t", NULL };
+static const char *lockcmd[]  = { "/usr/local/bin/slock", NULL };
 
 static const char *volupcmd[]  = { "/home/narso/dev/linux/scripts/audio.bash", "+", "5", NULL };
 static const char *voldowncmd[]  = { "/home/narso/dev/linux/scripts/audio.bash", "-", "5", NULL };
@@ -99,6 +100,7 @@ static const Key keys[] = {
 	{ MODKEY|ShiftMask,             XK_Return, spawn,          {.v = termcmd } },
 	{ MODKEY|ControlMask,           XK_t,      spawn,          {.v = translatecmd } },
 	{ MODKEY|ShiftMask,             XK_s,      spawn,          {.v = screenshotcmd } },
+	{ MODKEY|ShiftMask,             XK_Escape, spawn,          {.v = lockcmd } },
 	{ 0,                            XF86XK_AudioRaiseVolume, spawn, {.v = volupcmd } },
 	{ 0,                            XF86XK_AudioLowerVolume, spawn, {.v = voldowncmd } },
 	{ 0,                            XF86XK_AudioMute, spawn, {.v = volmutecmd } },
